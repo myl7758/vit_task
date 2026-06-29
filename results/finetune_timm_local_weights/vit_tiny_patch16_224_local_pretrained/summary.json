@@ -1,0 +1,9 @@
+{
+  "model_name": "vit_tiny_patch16_224",
+  "pretrained": true,
+  "checkpoint_path": "pretrained/vit_tiny_patch16_224.augreg_in21k_ft_in1k.safetensors",
+  "best_epoch": 8,
+  "best_val_acc": 0.9756,
+  "test_loss": 0.562085057926178,
+  "test_acc": 0.9762
+}

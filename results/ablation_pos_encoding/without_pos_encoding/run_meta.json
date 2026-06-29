@@ -1,0 +1,29 @@
+{
+  "config_path": "results/ablation_pos_encoding/tmp_without_pos.yaml",
+  "device": "cuda",
+  "num_parameters": 1197578,
+  "model": {
+    "patch_size": 4,
+    "embed_dim": 128,
+    "depth": 6,
+    "num_heads": 4,
+    "mlp_ratio": 4.0,
+    "dropout": 0.1,
+    "emb_dropout": 0.1,
+    "use_pos_embed": false,
+    "in_chans": 3,
+    "num_classes": 10,
+    "img_size": 32
+  },
+  "data": {
+    "dataset": "CIFAR10",
+    "data_dir": "./data",
+    "img_size": 32,
+    "batch_size": 128,
+    "num_workers": 4,
+    "val_ratio": 0.1,
+    "seed": 42,
+    "download": true,
+    "augment": true
+  }
+}

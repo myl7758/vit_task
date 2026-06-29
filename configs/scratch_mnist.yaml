@@ -1,0 +1,31 @@
+seed: 42
+device: auto
+amp: true
+epochs: 30
+out_dir: results/scratch_mnist
+
+data:
+  dataset: MNIST
+  data_dir: ./data
+  img_size: 28
+  batch_size: 128
+  num_workers: 4
+  val_ratio: 0.1
+  seed: 42
+  download: true
+  augment: true
+
+model:
+  patch_size: 7
+  embed_dim: 64
+  depth: 4
+  num_heads: 4
+  mlp_ratio: 4.0
+  dropout: 0.1
+  emb_dropout: 0.1
+  use_pos_embed: true
+
+optimizer:
+  name: adamw
+  lr: 0.0005
+  weight_decay: 0.05

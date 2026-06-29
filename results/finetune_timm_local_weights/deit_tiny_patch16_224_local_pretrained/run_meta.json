@@ -1,0 +1,18 @@
+{
+  "model_name": "deit_tiny_patch16_224",
+  "pretrained": true,
+  "checkpoint_path": "pretrained/deit_tiny_patch16_224.fb_in1k.safetensors",
+  "num_parameters": 5526346,
+  "data": {
+    "dataset": "CIFAR10",
+    "data_dir": "./data",
+    "img_size": 224,
+    "batch_size": 64,
+    "num_workers": 4,
+    "val_ratio": 0.1,
+    "seed": 42,
+    "download": false,
+    "augment": true
+  },
+  "device": "cuda"
+}

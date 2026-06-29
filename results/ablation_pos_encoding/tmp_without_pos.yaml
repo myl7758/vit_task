@@ -1,0 +1,28 @@
+seed: 42
+device: auto
+amp: true
+epochs: 80
+out_dir: results/ablation_pos_encoding/without_pos_encoding
+data:
+  dataset: CIFAR10
+  data_dir: ./data
+  img_size: 32
+  batch_size: 128
+  num_workers: 4
+  val_ratio: 0.1
+  seed: 42
+  download: true
+  augment: true
+model:
+  patch_size: 4
+  embed_dim: 128
+  depth: 6
+  num_heads: 4
+  mlp_ratio: 4.0
+  dropout: 0.1
+  emb_dropout: 0.1
+  use_pos_embed: false
+optimizer:
+  name: adamw
+  lr: 0.0005
+  weight_decay: 0.05

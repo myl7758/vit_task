@@ -1,0 +1,26 @@
+seed: 42
+device: auto
+amp: true
+epochs: 15
+out_dir: results/finetune_timm_cifar100
+label_smoothing: 0.1
+data:
+  dataset: CIFAR100
+  data_dir: ./data
+  img_size: 224
+  batch_size: 64
+  num_workers: 4
+  val_ratio: 0.1
+  seed: 42
+  download: false
+  augment: true
+optimizer:
+  lr: 5.0e-05
+  weight_decay: 0.05
+experiments:
+- model_name: vit_tiny_patch16_224
+  pretrained: true
+- model_name: deit_tiny_patch16_224
+  pretrained: true
+- model_name: vit_tiny_patch16_224
+  pretrained: false

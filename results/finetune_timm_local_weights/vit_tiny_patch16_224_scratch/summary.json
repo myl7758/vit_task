@@ -1,0 +1,9 @@
+{
+  "model_name": "vit_tiny_patch16_224",
+  "pretrained": false,
+  "checkpoint_path": null,
+  "best_epoch": 10,
+  "best_val_acc": 0.6516,
+  "test_loss": 1.261635682296753,
+  "test_acc": 0.6547
+}

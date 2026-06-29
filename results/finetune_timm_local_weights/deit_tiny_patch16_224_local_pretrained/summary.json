@@ -1,0 +1,9 @@
+{
+  "model_name": "deit_tiny_patch16_224",
+  "pretrained": true,
+  "checkpoint_path": "pretrained/deit_tiny_patch16_224.fb_in1k.safetensors",
+  "best_epoch": 9,
+  "best_val_acc": 0.9654,
+  "test_loss": 0.5756436220169068,
+  "test_acc": 0.9711
+}

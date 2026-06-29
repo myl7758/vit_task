@@ -1,0 +1,31 @@
+seed: 42
+device: auto
+amp: true
+epochs: 10
+out_dir: results/finetune_timm
+label_smoothing: 0.1
+
+data:
+  dataset: CIFAR10
+  data_dir: ./data
+  img_size: 224
+  batch_size: 64
+  num_workers: 4
+  val_ratio: 0.1
+  seed: 42
+  download: true
+  augment: true
+
+optimizer:
+  lr: 0.00005
+  weight_decay: 0.05
+
+# 对比不同预训练权重/初始化。pretrained=false 是随机初始化基线。
+# 若某个模型名在本机 timm 版本不可用，可运行：python -c "import timm; print(timm.list_models('*vit*tiny*'))"
+experiments:
+  - model_name: vit_tiny_patch16_224
+    pretrained: true
+  - model_name: deit_tiny_patch16_224
+    pretrained: true
+  - model_name: vit_tiny_patch16_224
+    pretrained: false

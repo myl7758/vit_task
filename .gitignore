@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.data/
+data/
+results/**/*.pt
+results/**/*.pth
+wandb/
+.DS_Store

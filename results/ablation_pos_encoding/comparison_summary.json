@@ -1,0 +1,18 @@
+{
+  "experiments": [
+    {
+      "best_epoch": 65,
+      "best_val_acc": 0.8076,
+      "test_loss": 0.5816101440429687,
+      "test_acc": 0.8124,
+      "use_pos_embed": true
+    },
+    {
+      "best_epoch": 79,
+      "best_val_acc": 0.74,
+      "test_loss": 0.8067538276672364,
+      "test_acc": 0.7321,
+      "use_pos_embed": false
+    }
+  ]
+}
